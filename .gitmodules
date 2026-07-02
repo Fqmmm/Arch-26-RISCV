@@ -1,0 +1,6 @@
+[submodule "cvfpu"]
+	path = cvfpu
+	url = https://github.com/openhwgroup/cvfpu.git
+[submodule "xv6-riscv"]
+	path = xv6-riscv
+	url = https://github.com/Fqmmm/xv6-riscv.git

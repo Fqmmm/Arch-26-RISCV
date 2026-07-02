@@ -1,0 +1,9 @@
+**/build/
+.history/*
+*.log
+*.fst
+*.out
+.gdb_history
+.vscode/
+.DS_Store
+*/riscv_manual.md
